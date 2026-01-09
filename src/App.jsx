@@ -33,7 +33,7 @@ function App() {
       {/* Header */}
       <header className="dashboard-header">
         <div className="header-content">
-          <h1>🏗️ Near Miss Dashboard</h1>
+          <h1> Near Miss Dashboard</h1>
           <p className="subtitle">Construction Safety Analytics • {data.kpis.total?.toLocaleString()} Records</p>
         </div>
       </header>
